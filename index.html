@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Aventura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bem-vindo à Aventura!</h1>
+    
+    <button class="meu-botao">Clique em mim!</button>
+    
+    <p>Este é o primeiro parágrafo.</p>
+    <p>Este é o segundo parágrafo.</p>
+    <p>Este é o terceiro parágrafo.</p>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+.meu-botao {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.meu-botao:hover {
+    background-color: #0056b3;
+}
+// Encontrar UM elemento (o primeiro botão com a classe 'meu-botao')
+let botao = document.querySelector('.meu-botao');
+
+// Encontrar TODOS os parágrafos
+let paragrafos = document.querySelectorAll('p');
+
+// Adicionar um evento ao botão
+botao.addEventListener('click', function() {
+    alert('Você clicou no botão!');
+});
+
+// Mudar a cor de todos os parágrafos
+paragrafos.forEach(function(paragrafo) {
+    paragrafo.style.color = 'blue';
+});
